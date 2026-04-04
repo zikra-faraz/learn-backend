@@ -1,0 +1,4 @@
+the job of web server is to serve pages
+nginx is a web server  
+someone request your url and server is reponsible to answer 
+port which is opened by server is going to be listen by server but when asked by user
